@@ -167,3 +167,4 @@ html:lang(ja) .closing h2,html:lang(zh) .closing h2,html:lang(ko) .closing h2{fo
 .floating-note>div{min-width:0;overflow-wrap:anywhere}
 .faq-list summary,.screen-caption{overflow-wrap:anywhere}
 .mobile-menu nav a{overflow-wrap:anywhere}
+.lesson-topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.25rem 1.5rem;list-style:none;padding:0}.lesson-topics a{display:block;padding:.65rem 0;text-decoration:underline;text-underline-offset:.2em}.lesson-topics a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
